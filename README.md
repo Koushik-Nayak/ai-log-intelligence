@@ -413,36 +413,36 @@ authorization role.
 Centralized operational metrics, log activity, severity
 distribution, and recent incidents.
 
-![Monitoring Dashboard](docs/screenshots/dashboard.png)
+![Monitoring Dashboard](docs/screenshots/01-dashboard.png)
 
 ### Semantic Log Search
 
 Natural language search with service, severity, and
 similarity-based filtering.
 
-![Semantic Search](docs/screenshots/semantic-search.png)
+![Semantic Search](docs/screenshots/02-semantic-search.png)
 
 #### Search Results
 
-![Semantic Search Results](docs/screenshots/semantic-results.png)
+![Semantic Search Results](docs/screenshots/03-semantic-results.png)
 
 ### AI-Powered Incident Investigation
 
 Incident context assembly and historical evidence retrieval.
 
-![Investigation Context](docs/screenshots/ai-investigation.png)
+![Investigation Context](docs/screenshots/04-ai-investigation.png)
 
 #### LLM-Generated Investigation Report
 
 Evidence-based explanations and diagnostic recommendations.
 
-![AI Investigation Report](docs/screenshots/investigation-report.png)
+![AI Investigation Report](docs/screenshots/05-investigation-report.png)
 
 #### Supporting Evidence
 
 Direct incident logs, historical evidence, and investigation history.
 
-![Investigation Evidence](docs/screenshots/investigation-evidence.png)
+![Investigation Evidence](docs/screenshots/06-investigation-evidence.png)
 
 ## Testing
 
