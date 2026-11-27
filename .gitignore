@@ -1,0 +1,100 @@
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials.json
+
+# ==========================================
+# Java / Spring Boot / Maven
+# ==========================================
+target/
+*.class
+*.log
+HELP.md
+
+# ==========================================
+# IDE and Editor Configuration
+# ==========================================
+.classpath
+.project
+.factorypath
+.settings/
+.metadata/
+.idea/
+.vscode/
+*.iml
+*.launch
+.springBeans
+.sts4-cache/
+
+# ==========================================
+# Python
+# ==========================================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Generated ML Models and Caches
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.safetensors
+.cache/
+
+# ==========================================
+# React / Node.js / Vite
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Local Infrastructure
+# ==========================================
+/tools/
+kafka-data/
+postgres-data/
+
+# ==========================================
+# Database Backups and Temporary Files
+# ==========================================
+*.dump
+*.backup
+*.bak
+*.tmp
+*.swp
+*.zip
+*.tar.gz
+*.tgz
+# Generated anomaly detection artifacts
+/ai-service/anomaly_detection/data/
+/ai-service/anomaly_detection/models/
+
+# Generated demo banking frontend
+/demo-banking/src/main/resources/static/

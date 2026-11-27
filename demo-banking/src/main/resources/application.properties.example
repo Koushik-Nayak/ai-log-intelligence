@@ -1,0 +1,24 @@
+# Database configuration
+spring.datasource.url=jdbc:postgresql://localhost:5432/demo_banking_db
+spring.datasource.username=postgres
+spring.datasource.password=${DB_PASSWORD}
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.open-in-view=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# Application configuration
+spring.application.name=demo-banking-backend
+server.port=8086
+
+# Log Intelligence integration
+log.intelligence.enabled=true
+log.intelligence.service-id=${LOG_INTELLIGENCE_SERVICE_ID}
+
+# Secure log forwarding
+log.intelligence.api-key=${LOG_INGESTION_API_KEY}
+log.intelligence.base-url=http://127.0.0.1:8085

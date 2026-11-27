@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1920" height="1080"
+     viewBox="0 0 1920 1080"
+     preserveAspectRatio="none">
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafaff"/>
+      <stop offset="100%" stop-color="#eeedf9"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1"
+              fill="#635bdb" opacity=".08"/>
+    </pattern>
+
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#635bdb" stop-opacity=".03"/>
+      <stop offset="50%" stop-color="#635bdb" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#635bdb" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#background)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+
+  <!-- Connected data infrastructure -->
+  <g stroke="#635bdb" stroke-width="2"
+     fill="none" opacity=".15">
+
+    <path d="M1050 140 H1190 V220 H1320"/>
+    <path d="M1420 220 H1510 V130 H1620"/>
+    <path d="M1680 190 V290 H1780"/>
+    <path d="M1370 270 V340 H1510"/>
+
+    <circle cx="1190" cy="140" r="5"/>
+    <circle cx="1510" cy="220" r="5"/>
+    <circle cx="1680" cy="290" r="5"/>
+
+    <!-- Application servers -->
+    <g transform="translate(940 85)">
+      <rect width="110" height="32" rx="7"/>
+      <rect y="40" width="110" height="32" rx="7"/>
+      <rect y="80" width="110" height="32" rx="7"/>
+      <circle cx="16" cy="16" r="3"/>
+      <circle cx="16" cy="56" r="3"/>
+      <circle cx="16" cy="96" r="3"/>
+      <path d="M65 16 H95 M65 56 H95 M65 96 H95"/>
+    </g>
+
+    <!-- Anomaly detection chart -->
+    <g transform="translate(1320 165)">
+      <rect width="100" height="105" rx="9"/>
+      <path d="M12 82 H88 M12 20 V82"/>
+      <path d="M18 68 L32 58 L45 65 L60 25 L72 49 L88 38"/>
+      <circle cx="60" cy="25" r="5"/>
+    </g>
+
+    <!-- Vector database -->
+    <g transform="translate(1620 90)">
+      <ellipse cx="60" cy="18" rx="60" ry="18"/>
+      <path d="M0 18 V98 C0 122 120 122 120 98 V18"/>
+      <path d="M0 58 C0 82 120 82 120 58"/>
+    </g>
+
+    <!-- AI processor -->
+    <g transform="translate(1510 310)">
+      <rect width="82" height="82" rx="12"/>
+      <rect x="18" y="18" width="46" height="46" rx="6"/>
+      <path d="M20 0 V-15 M41 0 V-15 M62 0 V-15
+               M20 82 V97 M41 82 V97 M62 82 V97
+               M0 20 H-15 M0 41 H-15 M0 62 H-15
+               M82 20 H97 M82 41 H97 M82 62 H97"/>
+      <text x="41" y="48" text-anchor="middle"
+            font-family="Arial, sans-serif"
+            font-size="20" fill="#635bdb"
+            stroke="none">AI</text>
+    </g>
+
+    <!-- Semantic search -->
+    <g transform="translate(1780 260)">
+      <circle cx="30" cy="30" r="28"/>
+      <path d="M50 50 L78 78" stroke-width="6"
+            stroke-linecap="round"/>
+    </g>
+
+    <!-- Event log document -->
+    <g transform="translate(60 700)">
+      <rect width="100" height="130" rx="8"/>
+      <path d="M18 25 H82 M18 45 H70
+               M18 65 H82 M18 85 H60 M18 105 H75"/>
+      <path d="M100 65 H160 V140 H230"/>
+      <circle cx="160" cy="65" r="5"/>
+    </g>
+
+  </g>
+
+  <!-- Subtle data-flow waves -->
+  <path d="M0 930 C350 790 530 1120 960 940
+           S1580 770 1920 880 V1080 H0 Z"
+        fill="url(#wave)"/>
+
+  <g fill="none" stroke="#635bdb"
+     stroke-width="1.3" opacity=".09">
+
+    <path d="M0 890 C350 750 530 1080 960 900 S1580 730 1920 840"/>
+    <path d="M0 905 C350 765 530 1095 960 915 S1580 745 1920 855"/>
+    <path d="M0 920 C350 780 530 1110 960 930 S1580 760 1920 870"/>
+    <path d="M0 935 C350 795 530 1125 960 945 S1580 775 1920 885"/>
+    <path d="M0 950 C350 810 530 1140 960 960 S1580 790 1920 900"/>
+    <path d="M0 965 C350 825 530 1155 960 975 S1580 805 1920 915"/>
+
+  </g>
+
+</svg>
