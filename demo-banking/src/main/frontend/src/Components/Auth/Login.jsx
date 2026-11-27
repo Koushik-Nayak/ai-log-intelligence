@@ -27,35 +27,32 @@ const Login = () => {
     setPassword(e.target.value);
   };
 
-  //* Handle form submit
   let handleSubmit = (e) => {
     e.preventDefault();
-    //* Fetch data from register to check if user is present
-    api
-      .get(`/register`)
-      .then((res) => {
 
-        //* To fetch each data and check if the email and password of a user is present or not
-        let user = res.data.data.find(
-          (u) => u.email === email && u.password === password,
-        );
-        //* If present
-        if (user) {
-          toast.success("Login Successful!");
-          //* Store the user details in browser local storage
-          localStorage.setItem("user", JSON.stringify(user));
-          setTimeout(() => {
-            navigate("/");
-          }, 3000);
-        } else {
-          //* If not present
-          toast.error("Invalid Credentials");
-        }
+    api
+      .post("/login", {
+        email: email,
+        password: password,
       })
-      //* If data cannot be fetched
+      .then((res) => {
+        let user = res.data.data;
+
+        toast.success("Login Successful!");
+
+        localStorage.setItem("user", JSON.stringify(user));
+
+        setTimeout(() => {
+          navigate("/");
+        }, 3000);
+      })
       .catch((err) => {
-        console.log(err);
-        toast.error("Something went wrong!");
+
+        if ([400, 401, 403].includes(err.response?.status)) {
+          toast.error("Invalid Credentials");
+        } else {
+          toast.error("Something went wrong!");
+        }
       });
   };
 

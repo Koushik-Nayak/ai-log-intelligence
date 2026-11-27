@@ -27,6 +27,14 @@ public class BankingRequestMonitoringFilter
 
         this.logForwardingService = logForwardingService;
     }
+    @Override
+    protected boolean shouldNotFilter(HttpServletRequest request) {
+
+        String path = request.getRequestURI()
+                .substring(request.getContextPath().length());
+
+        return !(path.equals("/api") || path.startsWith("/api/"));
+    }
 
     @Override
     protected void doFilterInternal(
